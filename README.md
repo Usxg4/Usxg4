@@ -17,7 +17,10 @@ Medellín, Colombia
 
 ---
 
-## Perfil
+## Sobre mí
+
+Este repositorio es mi presentación personal y profesional: reúne quién soy, lo que estoy
+aprendiendo y los proyectos que he construido.
 
 Estudiante de **Análisis y Desarrollo de Software (ADSO)** en el SENA, con enfoque en el
 desarrollo de aplicaciones web y APIs REST. Construyo soluciones con **Java y Spring Boot**
@@ -30,6 +33,7 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
 | --- | --- |
 | **Formación** | ADSO — SENA, Medellín (2025 – actualidad) |
 | **Enfoque** | Backend con Java y Spring Boot · desarrollo web |
+| **Intereses** | Fútbol, videojuegos, cine y tiempo en familia |
 | **Herramientas** | Git, GitHub, VS Code, Postman, Power BI |
 
 ## Tecnologías
