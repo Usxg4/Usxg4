@@ -31,7 +31,7 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
 
 | Dato | Detalle |
 | --- | --- |
-| **Formación** | ADSO — SENA, Medellín (2025 – actualidad) |
+| **Formación** | ADSO — Medellín (actualmente) |
 | **Enfoque** | Backend con Java y Spring Boot · desarrollo web |
 | **Intereses** | Fútbol, videojuegos, cine y tiempo en familia |
 | **Herramientas** | Git, GitHub, VS Code, Postman, Power BI |
