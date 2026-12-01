@@ -36,6 +36,13 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
 | **Intereses** | Fútbol, videojuegos, cine y tiempo en familia |
 | **Herramientas** | Git, GitHub, VS Code, Postman, Power BI |
 
+## Flujo de trabajo con Git
+
+- Ramas por funcionalidad y mensajes de commit descriptivos.
+- Ante un conflicto de fusión, reviso las marcas (`<<<<<<<`, `=======`, `>>>>>>>`),
+  conservo la versión correcta, guardo, ejecuto `git add` y cierro con `git commit`.
+- Integro los cambios mediante *pull requests* para revisarlos antes de fusionarlos.
+
 ## Tecnologías
 
 <div align="center">
