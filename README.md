@@ -11,7 +11,7 @@ Medellín, Colombia
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-usxg4.github.io-2F81F7?style=flat-square&logo=googlechrome&logoColor=white)](https://usxg4.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Usxg4-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Usxg4)
-[![Correo](https://img.shields.io/badge/Correo-EAUU34629620%40soy.sena.edu.co-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:EAUU34629620@soy.sena.edu.co)
+[![Correo](https://img.shields.io/badge/Correo-EAUU34629620%40soy.sena.edu.co-6E7781?style=flat-square&logo=gmail&logoColor=white)](mailto:EAUU34629620@soy.sena.edu.co)
 
 </div>
 
@@ -26,7 +26,7 @@ en el backend, **PostgreSQL** para la persistencia y **JavaScript** en la interf
 Me interesa el código legible, la documentación clara y el trabajo ordenado con control de
 versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *pull requests*.
 
-| | |
+| Dato | Detalle |
 | --- | --- |
 | **Formación** | ADSO — SENA, Medellín (2025 – actualidad) |
 | **Enfoque** | Backend con Java y Spring Boot · desarrollo web |
