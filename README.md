@@ -11,7 +11,7 @@ Medellín, Colombia
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-usxg4.github.io-2F81F7?style=flat-square&logo=googlechrome&logoColor=white)](https://usxg4.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Usxg4-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Usxg4)
-[![Correo](https://img.shields.io/badge/Correo-EAUU34629620%40soy.sena.edu.co-6E7781?style=flat-square&logo=gmail&logoColor=white)](mailto:EAUU34629620@soy.sena.edu.co)
+[![Contacto](https://img.shields.io/badge/Contacto-Escr%C3%ADbeme-6E7781?style=flat-square&logo=gmail&logoColor=white)](mailto:EAUU34629620@soy.sena.edu.co)
 
 </div>
 
