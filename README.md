@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&duration=3500&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&height=80&lines=Java+%2B+Spring+Boot;APIs+REST+%2B+PostgreSQL;Next.js+%2B+React;ADSO+%C2%B7+SENA" alt="Tecnologías y enfoque profesional" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&duration=3500&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&height=80&lines=Java+%2B+Spring+Boot;APIs+REST+%2B+PostgreSQL;Next.js+%C2%B7+App+Router;ADSO+%C2%B7+SENA" alt="Tecnologías y enfoque profesional" />
 
 <br>
 
@@ -25,7 +25,7 @@ aprendiendo y los proyectos que he construido.
 Estudiante de **Análisis y Desarrollo de Software (ADSO)** en el SENA, con enfoque en el
 desarrollo de aplicaciones web y APIs REST. Construyo soluciones con **Java y Spring Boot**
 en el backend, **PostgreSQL** para la persistencia y **JavaScript** en la interfaz. También
-desarrollo aplicaciones full stack con **Node.js, Express, React y Next.js**.
+desarrollo aplicaciones full stack con **Node.js, Express y Next.js**.
 
 Me interesa el código legible, la documentación clara y el trabajo ordenado con control de
 versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *pull requests*.
@@ -48,7 +48,7 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,js,html,css,react,nextjs,nodejs,express,git,github,vscode&perline=14" alt="Java, Spring, PostgreSQL, MySQL, JavaScript, HTML, CSS, React, Next.js, Node.js, Express, Git, GitHub y VS Code" />
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,js,html,css,nextjs,nodejs,express,git,github,vscode&perline=13" alt="Java, Spring, PostgreSQL, MySQL, JavaScript, HTML, CSS, Next.js, Node.js, Express, Git, GitHub y VS Code" />
 
 </div>
 
@@ -64,7 +64,7 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
     <td width="45%" valign="top">
       <h3>Inventario de Productos</h3>
       <p>Sistema full stack para gestionar el inventario de una tienda: CRUD completo, paginación, validación de datos, eliminación lógica y documentación interactiva con Swagger.</p>
-      <p><strong>Stack:</strong> Express · PostgreSQL · Next.js · React</p>
+      <p><strong>Stack:</strong> Express · PostgreSQL · Next.js</p>
       <p>
         <a href="https://github.com/Usxg4/inventario-productos">Ver repositorio →</a>
       </p>
