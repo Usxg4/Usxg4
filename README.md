@@ -52,7 +52,7 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
 
 </div>
 
-## Proyecto destacado
+## Proyectos destacados
 
 <table>
   <tr>
@@ -72,12 +72,31 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
   </tr>
 </table>
 
+<br>
+
+<table>
+  <tr>
+    <td width="55%">
+      <a href="https://github.com/Usxg4/springboot-usuarios-api">
+        <img src="https://raw.githubusercontent.com/Usxg4/springboot-usuarios-api/main/docs/preview.jpg" alt="Página de evidencia de la API de usuarios con el listado y los endpoints" width="100%" />
+      </a>
+    </td>
+    <td width="45%" valign="top">
+      <h3>API REST de Usuarios</h3>
+      <p>Servicio para gestionar usuarios con Spring Boot y PostgreSQL: CRUD, filtro por prioridad, arquitectura por capas, datos iniciales idempotentes y colección de Postman.</p>
+      <p><strong>Stack:</strong> Java · Spring Boot · JPA · PostgreSQL</p>
+      <p>
+        <a href="https://github.com/Usxg4/springboot-usuarios-api">Ver repositorio →</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 ## Otros proyectos
 
 | Proyecto | Descripción | Stack |
 | --- | --- | --- |
 | **[FútbolZone](https://github.com/Usxg4/proyecto-final-FutbolZone)** | Sitio web responsive con búsqueda instantánea, fichas de club en ventana modal y despliegue continuo en GitHub Pages. | HTML · CSS · JavaScript |
-| **[API de Usuarios](https://github.com/Usxg4/springboot-usuarios-api)** | API REST con operaciones CRUD, validación de datos, persistencia en PostgreSQL y colección de Postman para pruebas. | Java · Spring Boot · JPA · PostgreSQL |
 | **[Portafolio web](https://usxg4.github.io)** | Portafolio personal que reúne proyectos, habilidades y trayectoria de formación. | React · Vite · GitHub Pages |
 
 <p align="right"><a href="https://github.com/Usxg4?tab=repositories">Ver todos los repositorios →</a></p>
