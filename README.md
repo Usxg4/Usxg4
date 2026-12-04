@@ -17,40 +17,27 @@ Medellín, Colombia
 
 ---
 
-## Sobre mí
+## Portafolio
 
-Este repositorio es mi presentación personal y profesional: reúne quién soy, lo que estoy
-aprendiendo y los proyectos que he construido.
-
-Estudiante de **Análisis y Desarrollo de Software (ADSO)** en el SENA, con enfoque en el
-desarrollo de aplicaciones web y APIs REST. Construyo soluciones con **Java y Spring Boot**
-en el backend, **PostgreSQL** para la persistencia y **JavaScript** en la interfaz. También
-desarrollo aplicaciones full stack con **Node.js, Express y Next.js**.
-
-Me interesa el código legible, la documentación clara y el trabajo ordenado con control de
-versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *pull requests*.
-
-| Dato | Detalle |
-| --- | --- |
-| **Formación** | ADSO — Medellín (actualmente) |
-| **Enfoque** | Backend con Java y Spring Boot · desarrollo web |
-| **Intereses** | Fútbol, videojuegos, cine y tiempo en familia |
-| **Herramientas** | Git, GitHub, VS Code, Postman, Power BI, Node.js |
-
-## Flujo de trabajo con Git
-
-- Ramas por funcionalidad y mensajes de commit descriptivos.
-- Ante un conflicto de fusión, reviso las marcas (`<<<<<<<`, `=======`, `>>>>>>>`),
-  conservo la versión correcta, guardo, ejecuto `git add` y cierro con `git commit`.
-- Integro los cambios mediante *pull requests* para revisarlos antes de fusionarlos.
-
-## Tecnologías
+<p align="center">
+  <em>Proyectos, habilidades y trayectoria en un solo lugar.</em>
+</p>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,js,html,css,nextjs,nodejs,express,git,github,vscode&perline=13" alt="Java, Spring, PostgreSQL, MySQL, JavaScript, HTML, CSS, Next.js, Node.js, Express, Git, GitHub y VS Code" />
+<a href="https://usxg4.github.io">
+  <img src="assets/portafolio.jpg" alt="Vista previa del portafolio de Euliser Urrego" width="100%" />
+</a>
+
+<br><br>
+
+<a href="https://usxg4.github.io">
+  <img src="https://img.shields.io/badge/Explorar_mi_portafolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar mi portafolio" />
+</a>
 
 </div>
+
+---
 
 ## Proyectos destacados
 
@@ -92,14 +79,62 @@ versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *
   </tr>
 </table>
 
-## Otros proyectos
+<br>
 
-| Proyecto | Descripción | Stack |
-| --- | --- | --- |
-| **[FútbolZone](https://github.com/Usxg4/proyecto-final-FutbolZone)** | Sitio web responsive con búsqueda instantánea, fichas de club en ventana modal y despliegue continuo en GitHub Pages. | HTML · CSS · JavaScript |
-| **[Portafolio web](https://usxg4.github.io)** | Portafolio personal que reúne proyectos, habilidades y trayectoria de formación. | React · Vite · GitHub Pages |
+<table>
+  <tr>
+    <td width="55%">
+      <a href="https://usxg4.github.io/proyecto-final-FutbolZone/">
+        <img src="assets/proyecto-futbolzone.jpg" alt="Página de inicio de FútbolZone con buscador y hero" width="100%" />
+      </a>
+    </td>
+    <td width="45%" valign="top">
+      <h3>FútbolZone</h3>
+      <p>Sitio web responsive sobre fútbol: búsqueda instantánea de equipos, jugadores, partidos y noticias, fichas de club en ventana modal y despliegue continuo en GitHub Pages.</p>
+      <p><strong>Stack:</strong> HTML · CSS · JavaScript</p>
+      <p>
+        <a href="https://usxg4.github.io/proyecto-final-FutbolZone/">Ver sitio →</a><br>
+        <a href="https://github.com/Usxg4/proyecto-final-FutbolZone">Ver repositorio →</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="right"><a href="https://github.com/Usxg4?tab=repositories">Ver todos los repositorios →</a></p>
+
+---
+
+## Sobre mí
+
+Estudiante de **Análisis y Desarrollo de Software (ADSO)** en el SENA, con enfoque en el
+desarrollo de aplicaciones web y APIs REST. Construyo soluciones con **Java y Spring Boot**
+en el backend, **PostgreSQL** para la persistencia y **JavaScript** en la interfaz. También
+desarrollo aplicaciones full stack con **Node.js, Express y Next.js**.
+
+Me interesa el código legible, la documentación clara y el trabajo ordenado con control de
+versiones: commits descriptivos, ramas por funcionalidad y revisiones mediante *pull requests*.
+
+| Dato | Detalle |
+| --- | --- |
+| **Formación** | ADSO — Medellín (actualmente) |
+| **Enfoque** | Backend con Java y Spring Boot · desarrollo web |
+| **Intereses** | Fútbol, videojuegos, cine y tiempo en familia |
+| **Herramientas** | Git, GitHub, VS Code, Postman, Power BI, Node.js |
+
+## Tecnologías
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,js,html,css,nextjs,nodejs,express,git,github,vscode&perline=13" alt="Java, Spring, PostgreSQL, MySQL, JavaScript, HTML, CSS, Next.js, Node.js, Express, Git, GitHub y VS Code" />
+
+</div>
+
+## Flujo de trabajo con Git
+
+- Ramas por funcionalidad y mensajes de commit descriptivos.
+- Ante un conflicto de fusión, reviso las marcas (`<<<<<<<`, `=======`, `>>>>>>>`),
+  conservo la versión correcta, guardo, ejecuto `git add` y cierro con `git commit`.
+- Integro los cambios mediante *pull requests* para revisarlos antes de fusionarlos.
 
 ## Actividad
 
